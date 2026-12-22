@@ -1,0 +1,5 @@
+*.exe
+*.out
+bit_operations
+count_set_bits
+power_of_two
